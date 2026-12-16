@@ -20,10 +20,24 @@ export default function Hero() {
           <div className="hero-photo-wrap">
             <img src={portrait} alt="Foto Sannia Putri Savera" />
           </div>
+          
+          <div className="hero-copy">
+            <p className="role">Frontend Developer &amp; UI/UX Designer</p>
+            <h1 className="name">Sannia Putri Savera</h1>
+            <p className="tagline">
+              Saya membuat website cepat, bersih, dan mudah dihubungi dengan React. 
+              Setiap masalah pasti ada jalan keluarnya, ikuti alurnya saja.
+            </p>
+            <div className="hero-actions">
+              <a href="#/proyek" className="btn-primary">Lihat Proyek</a>
+              <a href="#/kontak" className="btn-outline">Hubungi Saya</a>
+            </div>
+          </div>
         </div>
 
-        <div className="cover-name" aria-hidden="true">
-          <span>{/* spacer to match cover composition */}</span>
+        <div className="scroll-hint" aria-hidden="true">
+          <span>Scroll</span>
+          <span className="line" />
         </div>
       </div>
     </section>
