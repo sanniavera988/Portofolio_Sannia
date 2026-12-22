@@ -6,7 +6,7 @@ export function Projects() {
 
   return (
     <section id="projects" className="bg-[#111111] py-10 lg:py-16 px-6 sm:px-10 lg:px-14 border-t border-[#1f1f1f] overflow-hidden min-h-screen scroll-mt-20">
-      <div className="max-w-[1600px] mx-auto">
+      <div className="relative max-w-[1600px] mx-auto">
 
         <h2 className="font-heading leading-[0.85] tracking-[-0.02em] text-[15vw] sm:text-[11vw] lg:text-[8vw] text-[#ffffff] mb-12 break-words">
           <span className="block">PROJECT SAYA</span>

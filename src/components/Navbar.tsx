@@ -1,9 +1,10 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { personalInfo } from '../data/portfolio';
 
 const navItems = [
   { label: 'Beranda', href: '#home' },
   { label: 'Tentang', href: '#about' },
+
   { label: 'Pendidikan', href: '#education' },
   { label: 'Skill', href: '#skills' },
   { label: 'Pengalaman', href: '#experience' },
@@ -52,7 +53,7 @@ export function Navbar() {
                 </button>
               ))}
             </div>
-            <a href={personalInfo.socialLinks.instagram.url} target="_blank" rel="noreferrer" className="group hidden lg:inline-flex items-center gap-2 px-4 py-2 border border-[#ffffff] text-[#efefef] text-xs font-semibold tracking-widest uppercase hover:bg-[#ffffff] hover:text-[#111111] transition-all">
+            <a href={personalInfo.socialLinks.whatsapp.url} target="_blank" rel="noreferrer" className="group hidden lg:inline-flex items-center gap-2 px-4 py-2 border border-[#ffffff] text-[#efefef] text-xs font-semibold tracking-widest uppercase hover:bg-[#ffffff] hover:text-[#111111] transition-all">
               <span className="w-1.5 h-1.5 rounded-full bg-[#ffffff] group-hover:bg-[#111111] transition-colors" />
               Let&apos;s Talk
             </a>

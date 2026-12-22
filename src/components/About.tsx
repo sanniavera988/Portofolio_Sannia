@@ -1,9 +1,9 @@
-﻿import { personalInfo } from '../data/portfolio';
+import { personalInfo } from '../data/portfolio';
 
 export function About() {
   return (
     <section id="about" className="bg-[#111111] relative overflow-hidden scroll-mt-20 border-t border-[#1f1f1f]">
-      <div className="max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-14 pt-8 pb-16 lg:pb-24 min-h-screen">
+      <div className="relative max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-14 pt-8 pb-16 lg:pb-24 min-h-screen">
 
         <div className="max-w-[1100px]" data-reveal>
           <h2 className="font-heading leading-[0.85] tracking-[-0.02em] text-[15vw] sm:text-[11vw] lg:text-[8vw] text-[#ffffff] mb-10 break-words">

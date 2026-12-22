@@ -1,9 +1,9 @@
-﻿import { softSkills, hardSkills } from '../data/portfolio';
+import { softSkills, hardSkills } from '../data/portfolio';
 
 export function Skills() {
   return (
     <section id="skills" className="bg-[#111111] relative overflow-hidden border-t border-[#1f1f1f] scroll-mt-20">
-      <div className="max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-14 pt-8 pb-16 lg:pb-24 min-h-screen">
+      <div className="relative max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-14 pt-8 pb-16 lg:pb-24 min-h-screen">
 
         <div className="max-w-[1200px]" data-reveal>
           <h2 className="font-heading leading-[0.85] tracking-[-0.02em] text-[15vw] sm:text-[11vw] lg:text-[8vw] text-[#ffffff] mb-10 break-words">
